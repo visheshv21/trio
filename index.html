@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trio</title>
+<meta name="description" content="Reminders, notes and calendar in one app.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Trio">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body data-tab="today">
+<div id="main"></div>
+<nav class="tabbar" aria-label="Sections"></nav>
+<div id="sheet"></div>
+<div id="asheet"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="imgIn" accept="image/*" hidden>
+<input type="file" id="bakIn" accept=".json,application/json" hidden>
+<script src="app.js"></script>
+</body>
+</html>
